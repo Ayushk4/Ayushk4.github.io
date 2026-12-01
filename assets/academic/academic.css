@@ -83,6 +83,9 @@ h2{font-size:1.85rem;font-weight:400;letter-spacing:-.015em;line-height:1.2;marg
 .news{list-style:none;margin:0;padding:0}
 .news li{margin:0 0 6px}
 .news time{font-weight:700;font-variant-numeric:tabular-nums;margin-right:4px}
+.talks{list-style:none;margin:0;padding:0}
+.talks li{margin:0 0 10px}
+.talks time{font-weight:700;font-variant-numeric:tabular-nums}
 
 /* publications */
 .lead-in{margin:0 0 16px}

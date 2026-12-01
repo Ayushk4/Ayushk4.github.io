@@ -12,7 +12,7 @@ byline_in_body: true  # the post's first lines carry authors, venue and links, s
 ---
 
 **Ayush Kaushal, Daria Yasafova, Irina Rish** · NeurIPS 2026 Workshop AXIOM: Foundations of Efficient Deep Learning (oral)
-[Paper](https://openreview.net/forum?id=WfamdVi3VV) · {% comment %}TODO(owner): public code URL, then restore: [Code](URL) · {% endcomment %}[BibTeX](#citation)
+[Paper](https://openreview.net/forum?id=WfamdVi3VV) · {% comment %}TODO(owner): public code URL, then restore: [Code](URL) · {% endcomment %}[Slides](/assets/talks/2026-12-megatabicl-axiom-oral.pdf) · [BibTeX](#citation)
 
 ## Summary
 

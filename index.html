@@ -90,6 +90,17 @@ permalink: /
   <p class="note">* Equal contribution.</p>
 </section>
 
+<section class="sec" id="talks" aria-labelledby="h-talks">
+  <h2 id="h-talks">Talks</h2>
+  <ul class="talks">
+    {%- for t in site.data.talks %}
+    <li><time datetime="{{ t.date }}">{{ t.when }}</time>: <em>{{ t.title | escape }}.</em> {{ t.venue | escape }}.
+      {%- if t.slides %} <span class="bl">[<a href="{{ t.slides | relative_url }}">Slides<span class="vh">: {{ t.title | escape }}</span></a>]</span>{% endif -%}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
 <section class="sec" id="blog" aria-labelledby="h-blog">
   <h2 id="h-blog">Blog</h2>
   <ul class="posts">

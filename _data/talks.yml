@@ -1,0 +1,15 @@
+# Talks for the homepage, newest first.
+# date is "YYYY-MM" (for the datetime attribute); when is the label shown.
+# slides: a path under /assets/talks/, or null for no slides link.
+
+- date: "2026-12"
+  when: "Dec 2026"
+  title: "MegaTabICL: Efficient Scaling of Tabular Foundation Model Pretraining"
+  venue: "Oral presentation, NeurIPS 2026 Workshop AXIOM: Foundations of Efficient Deep Learning, Paris"
+  slides: /assets/talks/2026-12-megatabicl-axiom-oral.pdf
+
+- date: "2026-11"
+  when: "Nov 2026"
+  title: "Enabling Agentic Discovery of Architectures for Structured-Data Foundation Models"
+  venue: "2026 AI & Finance Workshop (Mila and BNP Paribas), Montreal"
+  slides: null
