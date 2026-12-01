@@ -11,7 +11,7 @@ links:
 byline_in_body: true  # the post's first lines carry authors, venue and links, so the header shows only title and date
 ---
 
-**Ayush Kaushal, Daria Yasafova, Irina Rish** · NeurIPS 2026 Workshop AXIOM: Foundations of Efficient Deep Learning (poster)
+**Ayush Kaushal, Daria Yasafova, Irina Rish** · NeurIPS 2026 Workshop AXIOM: Foundations of Efficient Deep Learning (oral)
 [Paper](https://openreview.net/forum?id=WfamdVi3VV) · {% comment %}TODO(owner): public code URL, then restore: [Code](URL) · {% endcomment %}[BibTeX](#citation)
 
 ## Summary
